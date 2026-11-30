@@ -1,12 +1,11 @@
 
 # =====================================================================
 # KAYA NEXUS PERSONAL OS BOOTSTRAP
-# RESPONSIBILITIES \ SAFETY WORKER
+# PERSONAL DIGITAL ENVIRONMENT / SAFETY WORKER
 # =====================================================================
 
 [CmdletBinding()]
 param(
-    [string]$KayaRoot = 'C:\KAYA',
     [string]$CommandFile = '',
     [string]$ExecutionId = ''
 )
@@ -14,24 +13,78 @@ param(
 $ErrorActionPreference = 'Stop'
 
 # =====================================================================
-# 1. VERSION AND ENVIRONMENT
+# 1. VERSION / CONTEXT
 # =====================================================================
 
 $WorkerVersion = '1.0.0'
 $ArchitectureVersion = '1.0.0'
 
-$PersonalOSRoot = Join-Path $KayaRoot 'ENTITY\PROFILE\PERSONAL-OS'
+$StartedAt = (Get-Date).ToUniversalTime().ToString('o')
 
-$RuntimeRoot = Join-Path $KayaRoot 'RUNTIME'
-$LogRoot = Join-Path $RuntimeRoot 'LOGS'
-$SignalRoot = Join-Path $RuntimeRoot 'BUS\signals'
+$ContextPath = $env:NEXUS_CONTEXT_PATH
 
-$LogPath = Join-Path $LogRoot 'bootstrap.personal-os.log'
+if ([string]::IsNullOrWhiteSpace($ContextPath)) {
+    throw 'NEXUS_CONTEXT_PATH_NOT_CONFIGURED'
+}
+
+if (!(Test-Path -LiteralPath $ContextPath -PathType Leaf)) {
+    throw "NEXUS_CONTEXT_NOT_FOUND: $ContextPath"
+}
+
+$Context = Get-Content `
+    -LiteralPath $ContextPath `
+    -Raw `
+    -Encoding UTF8 | ConvertFrom-Json
+
+if (
+    $null -eq $Context.PATHS -or
+    [string]::IsNullOrWhiteSpace([string]$Context.PATHS.ROOT)
+) {
+    throw 'NEXUS_CONTEXT_ROOT_NOT_DEFINED'
+}
+
+$KayaRoot = [string]$Context.PATHS.ROOT
+
+$PersonalOSRoot = Join-Path `
+    $KayaRoot `
+    'ENTITY\PROFILE\PERSONAL-OS'
+
+$RuntimeRoot = if (
+    $Context.PATHS.RUNTIME -and
+    -not [string]::IsNullOrWhiteSpace([string]$Context.PATHS.RUNTIME)
+) {
+    [string]$Context.PATHS.RUNTIME
+}
+else {
+    Join-Path $KayaRoot 'RUNTIME'
+}
+
+$LogRoot = if (
+    $Context.PATHS.LOGS -and
+    -not [string]::IsNullOrWhiteSpace([string]$Context.PATHS.LOGS)
+) {
+    [string]$Context.PATHS.LOGS
+}
+else {
+    Join-Path $RuntimeRoot 'LOGS'
+}
+
+$SignalRoot = if (
+    $Context.PATHS.SIGNALS -and
+    -not [string]::IsNullOrWhiteSpace([string]$Context.PATHS.SIGNALS)
+) {
+    [string]$Context.PATHS.SIGNALS
+}
+else {
+    Join-Path $RuntimeRoot 'BUS\signals'
+}
+
+$LogPath = Join-Path `
+    $LogRoot `
+    'bootstrap.personal-os.log'
 
 $CommandId = ''
 $PersonalOSId = ''
-
-$StartedAt = (Get-Date).ToUniversalTime().ToString('o')
 
 # =====================================================================
 # 2. LOGGING
@@ -39,15 +92,19 @@ $StartedAt = (Get-Date).ToUniversalTime().ToString('o')
 
 function Write-WorkerLog {
     param(
+        [Parameter(Mandatory = $true)]
         [string]$Level,
+
+        [Parameter(Mandatory = $true)]
         [string]$Message
     )
 
     $Timestamp = (Get-Date).ToUniversalTime().ToString('o')
 
-    $Line = "[$Timestamp][$Level][PERSONAL-OS] $Message"
-
-    Add-Content -LiteralPath $LogPath -Value $Line -Encoding UTF8
+    Add-Content `
+        -LiteralPath $LogPath `
+        -Value "[$Timestamp][$Level][PERSONAL-OS] $Message" `
+        -Encoding UTF8
 }
 
 # =====================================================================
@@ -75,7 +132,7 @@ function Import-CommandContext {
 }
 
 # =====================================================================
-# 4. DIRECTORY INITIALIZATION
+# 4. DIRECTORY / JSON SAFETY
 # =====================================================================
 
 function Ensure-Directory {
@@ -94,10 +151,6 @@ function Ensure-Directory {
         Write-WorkerLog 'INFO' "DIRECTORY_CREATED $Path"
     }
 }
-
-# =====================================================================
-# 5. SAFE JSON INITIALIZATION
-# =====================================================================
 
 function Ensure-JsonFile {
     param(
@@ -119,7 +172,7 @@ function Ensure-JsonFile {
 
     $Json = ConvertTo-Json `
         -InputObject $Data `
-        -Depth 20
+        -Depth 30
 
     $TempPath = "$Path.tmp"
 
@@ -130,13 +183,14 @@ function Ensure-JsonFile {
 
     Move-Item `
         -LiteralPath $TempPath `
-        -Destination $Path
+        -Destination $Path `
+        -Force
 
     Write-WorkerLog 'INFO' "FILE_CREATED $Path"
 }
 
 # =====================================================================
-# 6. NEXUS WORKER SIGNAL
+# 5. WORKER SIGNAL
 # =====================================================================
 
 function Write-WorkerSignal {
@@ -152,14 +206,15 @@ function Write-WorkerSignal {
     }
 
     $Signal = [ordered]@{
-        command_id  = $CommandId
-        phase       = 'worker'
-        engine      = 'personal-os'
-        status      = $Status
-        progress    = $Progress
-        note        = $Note
-        result      = $Result
-        timestamp   = (Get-Date).ToUniversalTime().ToString('o')
+        command_id = $CommandId
+        execution_id = $ExecutionId
+        phase = 'worker'
+        engine = 'personal-os'
+        status = $Status
+        progress = $Progress
+        note = $Note
+        result = $Result
+        timestamp = (Get-Date).ToUniversalTime().ToString('o')
     }
 
     $SignalPath = Join-Path `
@@ -170,7 +225,7 @@ function Write-WorkerSignal {
 
     $Json = ConvertTo-Json `
         -InputObject $Signal `
-        -Depth 20
+        -Depth 30
 
     Set-Content `
         -LiteralPath $TempPath `
@@ -184,7 +239,7 @@ function Write-WorkerSignal {
 }
 
 # =====================================================================
-# 7. PERSONAL OS DIRECTORY MAP
+# 6. PERSONAL OS DIRECTORY MAP
 # =====================================================================
 
 function Initialize-DirectoryStructure {
@@ -192,21 +247,43 @@ function Initialize-DirectoryStructure {
     $Directories = @(
 
         # Personal OS domains
-        'CORE'
-        'BRIDGE'
+        'SYSTEM'
+        'DATA'
         'LIFE'
-        'SPACES'
-        'LIBRARY'
+        'SERVICES'
+        'LOGS'
         'CONNECTIONS'
-        'ACTIVITY'
-        'MEMORY'
+        'TOOLS'
+        'WORKSPACES'
         'STATE'
+
+        # life domains
+        'LIFE\activity'
 
         # Connection domains
         'CONNECTIONS\accounts'
-        'CONNECTIONS\contacts'
         'CONNECTIONS\services'
         'CONNECTIONS\integrations'
+
+        # services domains
+        'SERVICES\notes'
+        'SERVICES\documents'
+
+        # workspaces domains
+        'WORKSPACES\work'
+        'WORKSPACES\personal'
+
+        # state domains
+        'STATE\archive'
+        'STATE\inbox'
+
+        # tools domains
+        'TOOLS\downloads'
+        'TOOLS\projects'
+
+        # data domains
+        'DATA\prompts'
+        'DATA\library'
 
     )
 
@@ -221,12 +298,12 @@ function Initialize-DirectoryStructure {
 }
 
 # =====================================================================
-# 8. CORE INITIALIZATION
+# 7. CORE INITIALIZATION
 # =====================================================================
 
 function Initialize-Core {
 
-    $IdentityPath = Join-Path $PersonalOSRoot 'CORE\identity.json'
+    $IdentityPath = Join-Path $PersonalOSRoot 'SYSTEM\identity.json'
 
     $PersonalOSId = [guid]::NewGuid().ToString()
 
@@ -266,14 +343,14 @@ function Initialize-Core {
         entity_root = $PersonalOSRoot
 
         domains = @(
-            'CORE'
-            'BRIDGE'
+            'SYSTEM'
+            'DATA'
             'LIFE'
-            'SPACES'
-            'LIBRARY'
+            'SERVICES'
+            'LOGS'
             'CONNECTIONS'
-            'ACTIVITY'
-            'MEMORY'
+            'TOOLS'
+            'WORKSPACES'
             'STATE'
         )
 
@@ -324,30 +401,30 @@ function Initialize-Core {
         -Data $Identity
 
     Ensure-JsonFile `
-        -Path (Join-Path $PersonalOSRoot 'CORE\manifest.json') `
+        -Path (Join-Path $PersonalOSRoot 'SYSTEM\manifest.json') `
         -Data $Manifest
 
     Ensure-JsonFile `
-        -Path (Join-Path $PersonalOSRoot 'CORE\configuration.json') `
+        -Path (Join-Path $PersonalOSRoot 'SYSTEM\configuration.json') `
         -Data $Configuration
 
     Ensure-JsonFile `
-        -Path (Join-Path $PersonalOSRoot 'CORE\permissions.json') `
+        -Path (Join-Path $PersonalOSRoot 'SYSTEM\permissions.json') `
         -Data $Permissions
 
     Ensure-JsonFile `
-        -Path (Join-Path $PersonalOSRoot 'CORE\policies.json') `
+        -Path (Join-Path $PersonalOSRoot 'SYSTEM\policies.json') `
         -Data $Policies
 }
 
 # =====================================================================
-# 9. LIFE INITIALIZATION
+# 8. LIFE INITIALIZATION
 # =====================================================================
 
 function Initialize-Life {
 
     $Profile = [ordered]@{
-        schema_version = '1.0.0'
+        schema_version = '2.0.0'
         profile_id = [guid]::NewGuid().ToString()
         display_name = $null
         description = $null
@@ -358,7 +435,7 @@ function Initialize-Life {
     }
 
     $Preferences = [ordered]@{
-        schema_version = '1.0.0'
+        schema_version = '2.0.0'
         communication = @{}
         organization = @{}
         productivity = @{}
@@ -373,36 +450,91 @@ function Initialize-Life {
     Ensure-JsonFile `
         -Path (Join-Path $PersonalOSRoot 'LIFE\preferences.json') `
         -Data $Preferences
+
 }
 
 # =====================================================================
-# 10. ACCOUNTS INITIALIZATION
+# 9. ACCOUNTS INITIALIZATION
 # =====================================================================
 
 function Initialize-Accounts {
 
-    $AccountsRoot = Join-Path `
-        $PersonalOSRoot `
-        'CONNECTIONS\accounts'
+    $AccountRecordTemplate = [ordered]@{
+        account_id = $null
+        account_type = $null
+        category = $null
+        provider = $null
+        service = $null
+        platform = $null
 
-    Ensure-Directory -Path $AccountsRoot
+        display_name = $null
+        username = $null
+        email = $null
+        profile_url = $null
+
+        status = $null
+        role = $null
+        roles = @()
+
+        identifiers = @{}
+        tags = @()
+        metadata = @{}
+
+        connection_ref = $null
+        credential_ref = $null
+
+        notes = $null
+
+        created_at = $null
+        updated_at = $null
+        last_verified_at = $null
+    }
 
     $Registry = [ordered]@{
-        schema_version = '1.0.0'
+        schema_version = '2.0.0'
         registry_type = 'digital-account-registry'
+
+        purpose = 'Generic registry for any digital account or identity.'
+        secrets_policy = 'Store references only. Never store plaintext credentials or secrets.'
+
         accounts = @()
         total_accounts = 0
+
+        supported_categories = @(
+            'identity'
+            'communication'
+            'social'
+            'work'
+            'business'
+            'finance'
+            'shopping'
+            'education'
+            'cloud'
+            'developer'
+            'media'
+            'gaming'
+            'community'
+            'productivity'
+            'other'
+        )
+
+        record_template = $AccountRecordTemplate
+
         created_at = $StartedAt
         updated_at = $StartedAt
     }
 
     Ensure-JsonFile `
-        -Path (Join-Path $AccountsRoot 'registry.json') `
+        -Path (
+            Join-Path `
+                $PersonalOSRoot `
+                'CONNECTIONS\accounts\registry.json'
+        ) `
         -Data $Registry
 }
 
 # =====================================================================
-# 11. STATE INITIALIZATION
+# 10. STATE INITIALIZATION
 # =====================================================================
 
 function Initialize-State {
@@ -427,7 +559,7 @@ function Initialize-State {
 }
 
 # =====================================================================
-# 12. MAIN EXECUTION
+# 11. MAIN EXECUTION
 # =====================================================================
 
 $ExitCode = 0
@@ -495,14 +627,14 @@ try {
         worker_version = $WorkerVersion
         status = 'completed'
         initialized_domains = @(
-            'CORE'
-            'BRIDGE'
+            'SYSTEM'
+            'DATA'
             'LIFE'
-            'SPACES'
-            'LIBRARY'
+            'SERVICES'
+            'LOGS'
             'CONNECTIONS'
-            'ACTIVITY'
-            'MEMORY'
+            'TOOLS'
+            'WORKSPACES'
             'STATE'
         )
         account_registry = Join-Path `
@@ -553,7 +685,7 @@ catch {
 }
 
 # =====================================================================
-# 13. FINAL OUTPUT
+# 14. FINAL OUTPUT
 # =====================================================================
 
 if ($null -ne $Result) {
