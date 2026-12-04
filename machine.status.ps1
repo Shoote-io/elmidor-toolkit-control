@@ -8,7 +8,11 @@ param(
     [string]$ExecutionId
 )
 
-$ErrorActionPreference = "Stop"
+Set-StrictMode -Version Latest
+$ErrorActionPreference = 'Stop'
+$Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+$ScriptVersion = '1.0.0'
+$ScriptName    = 'machine.status'
 
 # =========================================================
 # CONTEXT
@@ -64,7 +68,7 @@ $BusSignalsPath = Join-Path `
 
 $StatePath = Join-Path `
     $Root `
-    "RUNTIME\STATE"
+    "RUNTIME\ARTIFACTS\results"
 
 $LogPath = Join-Path `
     $Root `
@@ -153,7 +157,7 @@ function Write-Signal {
         Log `
             "INFO" `
             "SIGNAL" `
-            "$CommandId => $Status"
+            "$CommandId => $Status : $Progress"
     }
     catch {
 
@@ -320,6 +324,10 @@ try {
         timestamp = (
             Get-Date
         ).ToUniversalTime().ToString("o")
+
+        ScriptName    = $ScriptName
+
+        ScriptVersion = $ScriptVersion
 
         machine = $env:COMPUTERNAME
 

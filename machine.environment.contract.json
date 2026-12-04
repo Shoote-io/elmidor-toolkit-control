@@ -1,0 +1,63 @@
+{
+  "worker": {
+    "name": "machine.environment",
+    "runtime": "powershell",
+    "script": "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\governance\\machine.environment.ps1",
+    "timeout_seconds": 1800
+  },
+
+  "permissions": {
+    "shell": true,
+    "network": true,
+    "filesystem": true,
+    "elevated": true
+  },
+
+  "enabled": true,
+
+  "allowed_actions": [
+    "install",
+    "verify",
+    "update"
+  ],
+
+  "requirements": {
+    "python": {
+      "required": true,
+      "version": "3.14.8",
+      "source": "official"
+    },
+    "ffmpeg": {
+      "required": true,
+      "version": "9.0.2",
+      "source": "official_project_windows_build"
+    },
+    "imagemagick": {
+      "required": true,
+      "version": "7.1.2-32",
+      "source": "official"
+    }
+  },
+
+  "execution": {
+    "scope": "machine",
+    "install_for_all_users": true,
+    "system_path": true,
+    "verify_after_install": true
+  },
+
+  "telemetry": {
+    "emit_worker_signal": true,
+    "emit_runtime_state": true,
+    "emit_progress": true
+  },
+
+  "recovery": {
+    "on_install_failure": "fail",
+    "on_verification_failure": "fail",
+    "automatic_retry": false
+  },
+
+  "version": "1.0.0",
+  "type": "worker"
+}

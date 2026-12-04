@@ -1,0 +1,86 @@
+{
+  "worker": {
+    "name": "media.processing",
+    "runtime": "powershell",
+    "script": "SYSTEM\\EXECUTION\\pipelines\\media.processing.ps1",
+    "timeout_seconds": 7200
+  },
+
+  "permissions": {
+    "shell": true,
+    "network": false,
+    "filesystem": true,
+    "elevated": false
+  },
+
+  "enabled": true,
+
+  "allowed_actions": [
+    "run"
+  ],
+
+  "execution": {
+    "mode": "single_pass",
+    "departments": [
+      "video"
+    ],
+    "wait_for_completion": true,
+    "child_workers": true,
+    "parallel_child_workers": true,
+    "retry": false
+  },
+
+  "input": {
+    "required": [
+      "command_id"
+    ],
+    "optional": [
+      "input_path",
+      "batch_size"
+    ]
+  },
+
+  "output": {
+    "type": "result",
+    "required": [
+      "status"
+    ]
+  },
+
+  "lifecycle": {
+    "start": true,
+    "heartbeat": true,
+    "complete": true,
+    "failure": true,
+    "stop_after_completion": true
+  },
+
+  "watchdog": {
+    "enabled": true,
+    "stall_timeout_seconds": 600,
+    "heartbeat_interval_seconds": 15,
+    "kill_stalled_worker": true,
+    "kill_process_tree": true
+  },
+
+  "telemetry": {
+    "emit_worker_signal": true,
+    "emit_runtime_state": true,
+    "emit_progress": true
+  },
+
+  "recovery": {
+    "on_child_failure": "fail_command",
+    "on_child_stall": "kill_and_fail",
+    "automatic_retry": false
+  },
+
+  "security": {
+    "allow_child_processes": true,
+    "allow_process_termination": true,
+    "allow_filesystem_operations": true
+  },
+
+  "version": "1.0.0",
+  "type": "worker"
+}

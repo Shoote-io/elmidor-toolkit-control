@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "contract_id": "runtime.observer.exclusions",
+  "contract_version": "1.0.0",
+  "enabled": true,
+  "description": "Files and paths that runtime.observer must not snapshot, track, journal, or use to trigger downstream processing.",
+  "path_resolution": {
+    "base": "RUNTIME_ROOT",
+    "separator": "\\\\",
+    "case_sensitive": false
+  },
+  "exclusions": {
+    "file_names": [
+        "runtime.observer.log",
+        "runtime.state.json",
+        "runtime.state.json.bak",
+        "runtime.observations.jsonl",
+        "runtime.active-changes.json.bak",
+        "runtime.active-changes.json",
+        "runtime.processor.log",
+        "general-observations.jsonl",
+        "message-pending.jsonl",
+        "attention-queue.jsonl",
+        "audit-records.jsonl",
+        "dedupe-index.jsonl",
+        "processor.state.json",
+        "response.triage.log",
+        "triage-decisions.jsonl",
+        "final-delivery-queue.jsonl",
+        "triage.state.json",
+        "keyword-table.jsonl",
+        "observation-analysis.jsonl",
+        "generator-input.jsonl",
+        "generator.reponse.log"
+    ],
+    "exact_paths": [
+    ],
+    "directories": [
+      "SYSTEM\\RESPONSE"
+    ],
+    "path_patterns": [
+    ]
+  },
+  "metadata": {
+    "owner": "runtime.observer",
+    "purpose": "Prevent internal production artifacts from feeding back into observation and processor loops.",
+    "updated_at": "2026-11-02"
+  }
+}

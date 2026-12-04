@@ -1,0 +1,18 @@
+{
+    "runtime":  {
+                    "state":  "online",
+                    "supervisor":  "online",
+                    "runtime_observer":  "online",
+                    "listener":  "online",
+                    "heartbeat":  "online",
+                    "queue_engine":  "online",
+                    "update_engine":  "online"
+                },
+    "lifecycle":  {
+                      "initialized_at":  "2026-11-23T04:02:40.5444805Z",
+                      "runtime_started_at":  "2026-11-23T04:02:40.5444805Z",
+                      "last_heartbeat":  null,
+                      "last_recovery":  null,
+                      "last_boot":  "2026-11-23T04:02:40.5444805Z"
+                  }
+}

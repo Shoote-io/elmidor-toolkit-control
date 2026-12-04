@@ -1,0 +1,8 @@
+{
+    "component":  "HEARTBEAT",
+    "runtime_root":  "C:\\KAYA",
+    "status":  "alive",
+    "timestamp_utc":  "2026-12-04T08:27:57.6882613Z",
+    "process_id":  12728,
+    "interval_seconds":  15
+}

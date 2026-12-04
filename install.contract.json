@@ -1,0 +1,30 @@
+{
+    "worker":  {
+                   "name":  "installer.engine",
+                   "type":  "engine",
+                   "runtime":  "powershell",
+                   "script":  "SYSTEM\\EXECUTION\\engines\\installer.engine.ps1",
+                   "version":  "1.0.0",
+                   "timeout_seconds":  300
+               },
+    "enabled":  true,
+    "permissions":  {
+                        "shell":  false,
+                        "network":  true,
+                        "filesystem":  true,
+                        "elevated":  false
+                    },
+    "allowed_actions":  [
+                            "download",
+                            "install"
+                        ],
+    "install":  {
+                    "base_url":  "https://raw.githubusercontent.com/Shoote-io/elmidor-toolkit-control/main",
+                    "allow_overwrite":  true,
+                    "verify_download":  true
+                },
+    "telemetry":  {
+                      "emit_worker_signal":  true,
+                      "emit_runtime_state":  true
+                  }
+}

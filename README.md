@@ -1,2 +1,3 @@
-# elmidor-toolkit-control
-control entry
+# ELMIDOR NEXUS
+
+Distributed AI-Native Runtime Environment
