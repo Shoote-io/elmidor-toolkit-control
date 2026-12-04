@@ -1,22 +1,14 @@
 {
     "surface":  {
-                    "name":  "ELMIDOR NEXUS RUNTIME SURFACE",
+                    "name":  "KAYA NEXUS RUNTIME SURFACE",
+                    "worker":  "update.engine",
                     "version":  "1.0.0",
-                    "created":  "2026-10-04T22:49:39.7077873Z",
+                    "generation":  "a87cf3dd-69ec-41fb-9edc-86cf39c3d58f",
+                    "created":  "2026-11-23T21:23:28.3632559Z",
+                    "updated":  "2026-12-04T05:12:59.2377118Z",
                     "root":  "C:\\KAYA",
+                    "entry_count":  290,
                     "files":  [
-                                  {
-                                      "relative":  "nexus.manifest.json",
-                                      "type":  "file"
-                                  },
-                                  {
-                                      "relative":  "README.md",
-                                      "type":  "file"
-                                  },
-                                  {
-                                      "relative":  "runtime.manifest.json",
-                                      "type":  "file"
-                                  },
                                   {
                                       "relative":  "ENTITY\\IDENTITY\\node.identity.json",
                                       "type":  "file"
@@ -26,16 +18,288 @@
                                       "type":  "file"
                                   },
                                   {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\.installed",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS\\accounts\\registry.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\media.processing.lock",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.audit.cursor.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.audit.state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.discovery.cursor.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata\\417fb211621b1e61\\facebook.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata\\417fb211621b1e61\\youtube.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\publisher\\upload-ledger.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\registry\\video.compress.registry.csv",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\registry\\video.registry.csv",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_analyzer.done",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_audit.done",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_compress.done",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_discovery.done",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_distribution.done",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE\\preferences.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE\\profile.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.analyzer.log",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.audit.log",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.compress.log",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.discovery.log",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.distribution.log",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\README.md",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\analyzer.video.py",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.analyzer.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.audit.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.compress.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.discovery.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.distribution.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.repair.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.speed.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\STATE\\bootstrap.state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\configuration.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\configuration\\publish.config.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\constitution\\worker.runtime.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\governance\\machine.environment.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\identity.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\manifest.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions\\facebook_credentials.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions\\youtube_credentials.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\policies.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.config.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.integration.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.schema.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_engine.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_engine.py",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_generator.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\profiles\\default.profile.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\video_inspector.py",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\video.upload.adapters.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\output\\VID_20240907_232315398_COMPRESSED_COMPRESSED.mp4.recordid",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\published\\VID_20240907_232315398_COMPRESSED_COMPRESSED.mp4",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\076204f5fa8f0723adbf29791b6d5e8c.mp4",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\076204f5fa8f0723adbf29791b6d5e8c.mp4.recordid",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\1_4956580250302547342.mp4",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\1_4956580250302547342.mp4.recordid",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "nexus.manifest.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\CONTRACTS\\events\\data.exclus.json",
+                                      "type":  "file"
+                                  },
+                                  {
                                       "relative":  "NEXUS\\CONTRACTS\\workers\\install.contract.json",
                                       "type":  "file"
                                   },
                                   {
-                                    "relative": "NEXUS/CONTRACTS/workers/machine.status.contract.json",
-                                    "type": "file"
+                                      "relative":  "NEXUS\\CONTRACTS\\workers\\machine.environment.contract.json",
+                                      "type":  "file"
                                   },
                                   {
-                                    "relative": "NEXUS/CONTRACTS/workers/run.personal-os.contract.json",
-                                    "type": "file"
+                                      "relative":  "NEXUS\\CONTRACTS\\workers\\machine.status.contract.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\CONTRACTS\\workers\\run.personal-os.contract.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\CONTRACTS\\workers\\start.media-processing.contract.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\CONTRACTS\\workers\\start.video-publish.contract.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\DATA\\observation-intelligence\\dedupe-index.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\DATA\\observation-intelligence\\general-observations.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\DATA\\observation-intelligence\\message-pending.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\DATA\\observation-intelligence\\processor.state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\DATA\\observation-intelligence\\runtime.processor.lock",
+                                      "type":  "file"
                                   },
                                   {
                                       "relative":  "NEXUS\\GOVERNANCE\\policies\\runtime.policy.json",
@@ -47,6 +311,106 @@
                                   },
                                   {
                                       "relative":  "NEXUS\\REGISTRY\\capabilities\\system.status.capability.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.active-changes.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.active-changes.json.bak",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.observations.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.observer.lock",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\events\\runtime.state.json.bak",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "NEXUS\\SCHEMAS\\runtime\\runtime.surface.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "README.md",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "runtime.manifest.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\ARTIFACTS\\results\\00de419a-d776-44ed-b57a-d1a408dc507f.result.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\ARTIFACTS\\results\\13596fa4-2c98-4aeb-9e4a-492722560eee.result.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\ARTIFACTS\\results\\a89f8f01-f31a-4259-b0b4-d566911c4672.result.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\ARTIFACTS\\results\\e1a75492-0af7-4367-ba28-2cea37a386ce.result.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\HEARTBEAT\\heartbeat.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\QUEUES\\completed\\2030cac1-eb88-4c6e-91f9-f9b5f716cc0e.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\QUEUES\\completed\\34b4e241-df82-4c3d-b153-26488cdbdd3f.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\QUEUES\\completed\\6b80c9d3-975e-48d0-9e13-23aff24b2f76.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\QUEUES\\failed\\453e62a3-3344-420a-a022-22a7ea436216.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\STATE\\archive\\00de419a-d776-44ed-b57a-d1a408dc507f.queue.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\STATE\\archive\\a89f8f01-f31a-4259-b0b4-d566911c4672.queue.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\STATE\\archive\\e1a75492-0af7-4367-ba28-2cea37a386ce.queue.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\STATE\\failed\\13596fa4-2c98-4aeb-9e4a-492722560eee.queue.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\STATE\\machine.environment.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "RUNTIME\\WORKERS\\executions\\live.progress.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\CORE\\bootstrap\\personal.os.ps1",
                                       "type":  "file"
                                   },
                                   {
@@ -70,7 +434,7 @@
                                       "type":  "file"
                                   },
                                   {
-                                      "relative":  "SYSTEM\\CORE\\bootstrap\\personal.os.ps1",
+                                      "relative":  "SYSTEM\\EXECUTION\\automations\\youtube.oauth.ps1",
                                       "type":  "file"
                                   },
                                   {
@@ -90,7 +454,19 @@
                                       "type":  "file"
                                   },
                                   {
-                                      "relative":  "SYSTEM\\EXECUTION\\pipelines\\update.engine.ps1",
+                                      "relative":  "SYSTEM\\EXECUTION\\pipelines\\media.processing.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\EXECUTION\\pipelines\\runtime.observer.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\EXECUTION\\pipelines\\video.publish.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\EXECUTION\\pipelines\\youtube.oauth.setup.ps1",
                                       "type":  "file"
                                   },
                                   {
@@ -98,13 +474,1279 @@
                                       "type":  "file"
                                   },
                                   {
+                                      "relative":  "SYSTEM\\EXECUTION\\services\\update.engine.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
                                       "relative":  "SYSTEM\\EXECUTION\\workers\\machine.status.ps1",
                                       "type":  "file"
                                   },
                                   {
-                                      "relative":  "NEXUS\\SCHEMAS\\runtime\\runtime.surface.json",
+                                      "relative":  "SYSTEM\\EXECUTION\\workers\\runtime.processor.ps1",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\audit\\data-evidence.audit.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\engine\\data.evidence.py",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\engine\\response.generator.py",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\extraction\\element-extractions.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\extraction\\evidence-table.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\intelligence\\action-keywords.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\intelligence\\correlation-groups.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\outcomes\\action-outcomes.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\outcomes\\incident-outcomes.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\outcomes\\notification-candidates.archive.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\outcomes\\notification-candidates.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\outcomes\\worker-results.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\final-delivery-queue.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-010ac01f9fd6ee98c6f118d7.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-31279c99ce2f4e6c40b5a4a5.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-3c7af095cebe0037cea5258a.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-6ec571a7e60a29c5f0387514.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-7d04d7665a31942ca4df31ab.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-9c2890ba24669c3fccae6855.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\message-fef3901b5c53e5aa505988a4.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\output\\response-generator.audit.jsonl",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\state\\action-state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\state\\data.evidence.input.cursor.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\state\\data.evidence.state.json",
+                                      "type":  "file"
+                                  },
+                                  {
+                                      "relative":  "SYSTEM\\RESPONSE\\template\\templates.json",
                                       "type":  "file"
                                   }
-                              ]
+                              ],
+                    "entries":  [
+                                    {
+                                        "relative":  "ENTITY",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\IDENTITY",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\IDENTITY\\node.identity.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\owner.profile.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\.installed",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS\\accounts",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS\\accounts\\registry.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS\\integrations",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\CONNECTIONS\\services",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\library",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\analysis",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\media.processing.lock",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.audit.cursor.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.audit.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\meta\\video.discovery.cursor.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata\\417fb211621b1e61",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata\\417fb211621b1e61\\facebook.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\metadata\\417fb211621b1e61\\youtube.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\payloads",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\publisher",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\publisher\\upload-ledger.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\registry",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\registry\\video.compress.registry.csv",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\registry\\video.registry.csv",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_analyzer.done",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_audit.done",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_compress.done",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_discovery.done",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\media\\signals\\video_distribution.done",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\DATA\\prompts",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE\\activity",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE\\preferences.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LIFE\\profile.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\audit",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\errors",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.analyzer.log",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.audit.log",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.compress.log",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.discovery.log",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\LOGS\\services\\video.distribution.log",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\README.md",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\documents",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\analyzer.video.py",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.analyzer.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.audit.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.compress.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.discovery.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.distribution.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.repair.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\media\\workers\\video.speed.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SERVICES\\notes",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\STATE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\STATE\\archive",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\STATE\\bootstrap.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\STATE\\inbox",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\configuration",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\configuration.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\configuration\\publish.config.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\constitution",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\constitution\\worker.runtime.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\governance",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\governance\\machine.environment.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\identity.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\manifest.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions\\facebook_credentials.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\permissions\\youtube_credentials.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\SYSTEM\\policies.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\ai",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\downloads",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.config.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.integration.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata.schema.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_engine.py",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\metadata_generator.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\profiles",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\profiles\\default.profile.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\metadata\\video_inspector.py",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\media\\publisher\\video.upload.adapters.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\TOOLS\\projects",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\compress",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\input",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\output",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\output\\VID_20240907_232315398_COMPRESSED_COMPRESSED.mp4.recordid",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\published",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\published\\VID_20240907_232315398_COMPRESSED_COMPRESSED.mp4",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\repair",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\review",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\review\\failed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\076204f5fa8f0723adbf29791b6d5e8c.mp4",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\076204f5fa8f0723adbf29791b6d5e8c.mp4.recordid",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\1_4956580250302547342.mp4",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\skip\\1_4956580250302547342.mp4.recordid",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\media\\speed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\personal",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "ENTITY\\PROFILE\\PERSONAL-OS\\WORKSPACES\\work",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "nexus.manifest.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\events",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\events\\data.exclus.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\install.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\machine.environment.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\machine.status.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\run.personal-os.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\start.media-processing.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\CONTRACTS\\workers\\start.video-publish.contract.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence\\dedupe-index.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence\\general-observations.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence\\message-pending.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence\\processor.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\DATA\\observation-intelligence\\runtime.processor.lock",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE\\permissions",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE\\policies",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE\\policies\\runtime.policy.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE\\security",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\GOVERNANCE\\security\\security.policy.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\REGISTRY",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\REGISTRY\\capabilities",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\REGISTRY\\capabilities\\system.status.capability.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\REGISTRY\\commands",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\REGISTRY\\workers",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.active-changes.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.active-changes.json.bak",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.observations.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.observer.lock",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\events\\runtime.state.json.bak",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\runtime",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "NEXUS\\SCHEMAS\\runtime\\runtime.surface.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "README.md",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "runtime.manifest.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\payloads",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\results",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\results\\00de419a-d776-44ed-b57a-d1a408dc507f.result.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\results\\13596fa4-2c98-4aeb-9e4a-492722560eee.result.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\results\\a89f8f01-f31a-4259-b0b4-d566911c4672.result.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\ARTIFACTS\\results\\e1a75492-0af7-4367-ba28-2cea37a386ce.result.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\BUS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\BUS\\incoming",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\BUS\\ingress",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\BUS\\signals",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\EVENTS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\EVENTS\\failed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\EVENTS\\incoming",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\EVENTS\\processed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\HEARTBEAT",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\HEARTBEAT\\heartbeat.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\LOCS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\completed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\completed\\2030cac1-eb88-4c6e-91f9-f9b5f716cc0e.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\completed\\34b4e241-df82-4c3d-b153-26488cdbdd3f.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\completed\\6b80c9d3-975e-48d0-9e13-23aff24b2f76.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\deadletter",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\failed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\failed\\453e62a3-3344-420a-a022-22a7ea436216.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\pending",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\QUEUES\\processing",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\RECOVERY",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\SESSIONS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\archive",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\archive\\00de419a-d776-44ed-b57a-d1a408dc507f.queue.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\archive\\a89f8f01-f31a-4259-b0b4-d566911c4672.queue.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\archive\\e1a75492-0af7-4367-ba28-2cea37a386ce.queue.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\deadletter",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\failed",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\failed\\13596fa4-2c98-4aeb-9e4a-492722560eee.queue.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\locks",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\machine.environment.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\STATE\\signals",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\SUPERVISOR",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\TEMP",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\TEMP\\workspace",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\WORKERS",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\WORKERS\\executions",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "RUNTIME\\WORKERS\\executions\\live.progress.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\COMMUNICATION",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\COMMUNICATION\\listener",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\COMMUNICATION\\sessions",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\COMMUNICATION\\webhooks",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\bootstrap",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\bootstrap\\personal.os.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\lifecycle",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\lifecycle\\runtime.lifecycle.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\locks",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\recovery",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\state",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\state\\cloud.registration.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\state\\environment.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\state\\runtime.context.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\CORE\\state\\runtime.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\automations",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\automations\\youtube.oauth.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\engines",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\engines\\installer.engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\modules",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\modules\\queue.engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\modules\\runtime.supervisor.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\operations",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\operations\\listener.engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\pipelines",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\pipelines\\media.processing.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\pipelines\\runtime.observer.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\pipelines\\video.publish.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\pipelines\\youtube.oauth.setup.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\services",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\services\\heartbeat.engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\services\\update.engine.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\workers",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\workers\\machine.status.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\EXECUTION\\workers\\runtime.processor.ps1",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\agents",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\context",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\embeddings",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\planning",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\reasoning",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\routing",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\INTELLIGENCE\\semantic",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\audit",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\audit\\data-evidence.audit.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\engine",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\engine\\data.evidence.py",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\engine\\response.generator.py",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\extraction",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\extraction\\element-extractions.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\extraction\\evidence-table.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\intelligence",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\intelligence\\action-keywords.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\intelligence\\correlation-groups.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes\\action-outcomes.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes\\incident-outcomes.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes\\notification-candidates.archive.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes\\notification-candidates.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\outcomes\\worker-results.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\final-delivery-queue.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-010ac01f9fd6ee98c6f118d7.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-31279c99ce2f4e6c40b5a4a5.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-3c7af095cebe0037cea5258a.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-6ec571a7e60a29c5f0387514.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-7d04d7665a31942ca4df31ab.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-9c2890ba24669c3fccae6855.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\message-fef3901b5c53e5aa505988a4.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\output\\response-generator.audit.jsonl",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\state",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\state\\action-state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\state\\data.evidence.input.cursor.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\state\\data.evidence.state.json",
+                                        "type":  "file"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\template",
+                                        "type":  "directory"
+                                    },
+                                    {
+                                        "relative":  "SYSTEM\\RESPONSE\\template\\templates.json",
+                                        "type":  "file"
+                                    }
+                                ]
                 }
 }
